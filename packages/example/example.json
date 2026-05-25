@@ -1,0 +1,4 @@
+{
+  "run" : "usr/apps/example/exapmle.lua",
+  "download" : "https://my-package-download-url.com/packages/exapmle/example.lua"
+}

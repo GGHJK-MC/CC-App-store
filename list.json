@@ -1,0 +1,25 @@
+{
+  "categories" : [
+    "Utility",
+    "Pocket",
+    "Game",
+    "Toy",
+    "Operating System",
+    "Networking",
+    "Malicious",
+    "API",
+    "Turtle",
+    "Command",
+    "HTTP"
+  ],
+  "packages" : [
+    {
+      "name": "Example App",
+      "id": "example",
+      "category": "Utility",
+      "description": "A simple example application",
+      "version": "1.0.0",
+      "metadata": "https://raw.githubusercontent.com/GGHJK-MC/CC-App-store/main/Github/packages/example/example.json"
+    }
+  ]
+}
