@@ -19,7 +19,7 @@
       "category": "Utility",
       "description": "A simple example application",
       "version": "1.0.0",
-      "metadata": "https://raw.githubusercontent.com/GGHJK-MC/CC-App-store/main/Github/packages/example/example.json"
+      "metadata": "https://raw.githubusercontent.com/GGHJK-MC/CC-App-store/refs/heads/master/list.json"
     }
   ]
 }
